@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lista de Compras</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div
+      class="container d-flex flex-column align-items-center justify-content-center min-vh-100"
+    >
+      <div class="w-100" style="max-width: 500px">
+        <!-- ALERTA -->
+        <div id="divAlerta"></div>
+
+        <h2 class="text-center mb-4">Lista de Compras</h2>
+
+        <!-- INPUT + BOTÃO -->
+        <div class="input-group mb-3">
+          <input
+            type="text"
+            id="inputItem"
+            class="form-control"
+            placeholder="Digite o item..."
+          />
+          <button class="btn btn-primary" id="btnAdicionar">Adicionar</button>
+        </div>
+
+        <!-- LISTA -->
+        <ul class="list-group" id="lista"></ul>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

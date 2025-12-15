@@ -1,0 +1,202 @@
+<!-- //Wothon Mateus de araujo
+//12111BSI262 -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Wothon Mateus</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #0077cc;
+            color: white;
+            padding: 30px 10px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #005fa3;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 10px 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color: #ffcc00;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        img {
+            display: block;
+            margin: 0 auto 10px;
+            border-radius: 50%;
+            border: 3px solid #0077cc;
+        }
+
+        h1, h2 {
+            color: #0077cc;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #0077cc;
+        }
+
+        a:hover {
+            color: #005fa3;
+        }
+
+        hr {
+            margin: 30px 0;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #0077cc;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: #ffcc00;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            main {
+                padding: 20px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Currículo - Wothon Mateus</h1>
+        <p>Desenvolvedor Full Stack | Analista de Sistemas</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#competencias">Competências</a></li>
+            <li><a href="#formacao">Formação Acadêmica</a></li>
+            <li><a href="#experiencia">Experiência Profissional</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Foto e apresentação -->
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Foto de perfil" width="150">
+        <p><strong>Wothon Mateus</strong></p>
+        <p>Profissional dedicado à criação de soluções tecnológicas eficientes e inovadoras.</p>
+
+        <hr>
+
+        <!-- Competências -->
+        <h2 id="competencias">Principais Competências</h2>
+        <ul>
+            <li>Desenvolvimento Web (HTML, CSS, JavaScript, PHP)</li>
+            <li>Programação em C e Python</li>
+            <li>Banco de Dados (MySQL, PostgreSQL)</li>
+            <li>Metodologias Ágeis e trabalho em equipe</li>
+        </ul>
+
+        <hr>
+
+        <!-- Formação -->
+        <h2 id="formacao">Formação Acadêmica</h2>
+        <ul>
+            <li><strong>Bacharelado em Ciência da Computação</strong> – 
+                <a href="https://www.ufpe.br/" target="_blank">Universidade Federal de Pernambuco (UFPE)</a> – 2021–2025
+            </li>
+            <li><strong>Bacharelado em Sistema de Informação</strong> – 
+                <a href="https://facom.ufu.br/graduacao/bsi-santamonica/fichas-de-disciplinas-curriculo-2016-1" target="_blank">Universidade Federal de Uberlândia (UFU)</a> – 2018–2020
+            </li>
+        </ul>
+
+        <hr>
+
+        <!-- Experiência -->
+        <h2 id="experiencia">Experiência Profissional</h2>
+        <ul>
+            <li><strong>Estagiário de Desenvolvimento</strong> (2023–Atual)
+                <p>Desenvolvimento de aplicações web e integração de APIs RESTful.</p>
+            </li>
+            <li><strong>Assistente de TI</strong> (2021–2023)
+                <p>Manutenção de sistemas internos e suporte técnico.</p>
+            </li>
+        </ul>
+
+        <p><a href="experiencia.html" target="_blank"><strong>Veja as experiências profissionais em detalhes</strong></a></p>
+
+        <hr>
+
+        <!-- Contato -->
+        <h2 id="contato">Contato</h2>
+        <p><strong>Email:</strong> wothon.araujo@example.com</p>
+        <p><strong>Telefone:</strong> (34) 99999-8888</p>
+        <p><strong>Endereço:</strong> Rua das Flores, 123 - Uberlândia, MG</p>
+        <p><a href="contato.html" target="_blank"><strong>Clique aqui para entrar em contato</strong></a></p>
+    </main>
+
+    <footer>
+        <p>© 2025 Wothon Mateus | Ícones por <a href="https://br.freepik.com/" target="_blank">Freepik</a></p>
+    </footer>
+
+</body>
+</html>

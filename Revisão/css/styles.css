@@ -1,0 +1,17 @@
+/* Item comprado */
+.comprado {
+    text-decoration: line-through;
+    color: #adb5bd;
+    background-color: #f8f9fa;
+}
+
+/* Hover nos itens */
+.list-group-item {
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.list-group-item:hover {
+    background-color: #f1f3f5;
+}
+
